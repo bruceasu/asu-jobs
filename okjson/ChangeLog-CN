@@ -1,0 +1,39 @@
+0.0.10.0	2019-05-04		calvin
+			* 增加了只有public属性才能参与序列化/反序列化的约束
+			* 增加了List<LocalDate>,List<LocalTime>,List<LocalDateTime>支持
+			* 解决了OKJSON.objectToFile写已存在文件前没有截断大小的问题
+
+0.0.9.0		2019-04-12		calvin
+			* 静态类OKJSON新增方法objectToFile和fileToObject
+			* 新增Demo.java
+			* JSON数组简单类型新增支持日期、时间
+			* 编写README.md
+			* 编写README.zh-CN.md
+
+0.0.8.0		2019-04-11		calvin
+			* 支持日期、时间属性的序列化/反序列化
+			* 增加注解OkJsonDateTimeFormatter用于格式化日期、时间属性
+			* 修正了转义符序列化/反序列化的BUG
+
+0.0.7.0		2019-02-28		calvin
+			* 增加序列化对象
+
+0.0.6.0		2019-02-28		calvin
+			* 增加反序列化子对象的非原始类型属性
+			* 增加压测程序
+
+0.0.5.0		2019-02-27		calvin
+			* 增加反序列化子对象数组
+			
+0.0.4.0		2019-02-26		calvin
+			* 增加反序列化对象属性和方法的缓存
+			
+0.0.3.0		2019-02-25		calvin
+			* 增加反序列化值数组
+			
+0.0.2.0		2019-02-24		calvin
+			* 增加可选的使用设置器设置属性值
+
+0.0.1.0		2019-02-23		calvin
+			* 创建
+			* 增加反序列化任意层次的属性

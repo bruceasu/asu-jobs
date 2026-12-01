@@ -1,7 +1,7 @@
 .idea
 .settings
 *.iml
-target
+target/
 *.log
 *.class
 *.jar
@@ -9,3 +9,7 @@ target
 .factorypath
 .project
 .m2
+*.7z
+*.bak
+*~
+~*
